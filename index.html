@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة إتقان - منصة تعليمية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="photos/logo.png" alt="شعار منصة إتقان" class="logo">
+                <h1>منصة إتقان</h1>
+            </div>
+            
+            <!-- Menu Toggle Button -->
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="#courses"><i class="fas fa-book"></i> الدورات</a></li>
+                    <li><a href="#about"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                    <li><a href="#login" class="login-btn"><i class="fas fa-user"></i> تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>مرحباً بك في منصة إتقان</h2>
+                <p>منصة تعليمية شاملة للطلاب الجامعيين تقدم أدوات ذكية وملفات وشروحات وموارد تعليمية متنوعة لمساعدتك في تنظيم رحلتك الأكاديمية وفهم المواد ومتابعة خططك الدراسية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>مميزات المنصة</h2>
+            <div class="features-grid">
+                <div class="feature-card" onclick="openModal('support-modal')">
+                    <div class="card-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>دعم مستمر</h3>
+                    <p>فريق متخصص لمساعدتك في رحلتك الأكاديمية وتقديم الدعم الفني والتعليمي</p>
+                    <div class="card-hover-effect"></div>
+                </div>
+                
+                <div class="feature-card" onclick="openModal('services-modal')">
+                    <div class="card-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>خدمات متنوعة</h3>
+                    <p>خدمات مجانية ومدفوعة تشمل المراجعة اللغوية، الترجمة، وإعداد البحوث</p>
+                    <div class="card-hover-effect"></div>
+                </div>
+                
+                <div class="feature-card" onclick="openModal('tools-modal')">
+                    <div class="card-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>أدوات ذكية</h3>
+                    <p>حاسبات المعدل التراكمي والفصلي، وأدوات تحويل الملفات، وأدوات تنظيم الجدول الدراسي</p>
+                    <div class="card-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Windows -->
+    <div id="support-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('support-modal')">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-headset"></i>
+                <h3>دعم مستمر</h3>
+            </div>
+            <div class="modal-body">
+                <p>نحن هنا لمساعدتك في كل خطوة من رحلتك الأكاديمية:</p>
+                <ul>
+                    <li>دعم فني متاح 24/7</li>
+                    <li>استشارات أكاديمية مجانية</li>
+                    <li>مساعدة في استخدام أدوات المنصة</li>
+                    <li>إرشاد في التخطيط الدراسي</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="services-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('services-modal')">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-cogs"></i>
+                <h3>خدمات متنوعة</h3>
+            </div>
+            <div class="modal-body">
+                <p>مجموعة شاملة من الخدمات التعليمية:</p>
+                <div class="services-list">
+                    <div class="service-item">
+                        <strong>خدمات مجانية:</strong>
+                        <ul>
+                            <li>مراجعة أولية للنصوص</li>
+                            <li>نصائح أكاديمية عامة</li>
+                        </ul>
+                    </div>
+                    <div class="service-item">
+                        <strong>خدمات مدفوعة:</strong>
+                        <ul>
+                            <li>المراجعة اللغوية المتقدمة</li>
+                            <li>الترجمة الأكاديمية</li>
+                            <li>إعداد البحوث والتقارير</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="tools-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('tools-modal')">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-calculator"></i>
+                <h3>أدوات ذكية</h3>
+            </div>
+            <div class="modal-body">
+                <p>أدوات متطورة لتسهيل حياتك الجامعية:</p>
+                <div class="tools-grid">
+                    <div class="tool-item">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>حاسبة المعدل</h4>
+                        <p>احسب معدلك التراكمي والفصلي بدقة</p>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-file-export"></i>
+                        <h4>محول الملفات</h4>
+                        <p>تحويل بين صيغ الملفات المختلفة</p>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h4>منظم الجدول</h4>
+                        <p>تنظيم جدولك الدراسي بذكاء</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <div class="container">
+            <h2>الدورات المتاحة</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>البرمجة للمبتدئين</h3>
+                        <p>تعلم أساسيات البرمجة من الصفر</p>
+                        <div class="course-info">
+                            <span class="duration"><i class="fas fa-clock"></i> 40 ساعة</span>
+                            <span class="level"><i class="fas fa-signal"></i> مبتدئ</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">ابدأ الدورة</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>التصميم الجرافيكي</h3>
+                        <p>إتقان فنون التصميم الرقمي</p>
+                        <div class="course-info">
+                            <span class="duration"><i class="fas fa-clock"></i> 35 ساعة</span>
+                            <span class="level"><i class="fas fa-signal"></i> متوسط</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">ابدأ الدورة</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>التسويق الرقمي</h3>
+                        <p>استراتيجيات التسويق الحديثة</p>
+                        <div class="course-info">
+                            <span class="duration"><i class="fas fa-clock"></i> 30 ساعة</span>
+                            <span class="level"><i class="fas fa-signal"></i> متقدم</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">ابدأ الدورة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>عن منصة إتقان</h2>
+                    <p>منصة إتقان هي منصة تعليمية رائدة تهدف إلى توفير تعليم عالي الجودة للجميع. نحن نؤمن بأن التعلم حق للجميع ونسعى لجعل المعرفة متاحة ومفهومة للكل.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> أكثر من 1000 دورة تعليمية</li>
+                        <li><i class="fas fa-check"></i> خبراء ومدربين معتمدين</li>
+                        <li><i class="fas fa-check"></i> شهادات معترف بها دولياً</li>
+                        <li><i class="fas fa-check"></i> دعم فني على مدار الساعة</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>50,000+</h3>
+                        <p>طالب مسجل</p>
+                    </div>
+                    <div class="stat">
+                        <h3>1,200+</h3>
+                        <p>دورة تعليمية</p>
+                    </div>
+                    <div class="stat">
+                        <h3>95%</h3>
+                        <p>معدل الرضا</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@itqan-platform.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>الهاتف</h4>
+                            <p>+966 11 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>العنوان</h4>
+                            <p>الرياض، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="الاسم الكامل" required>
+                    <input type="email" placeholder="البريد الإلكتروني" required>
+                    <textarea placeholder="رسالتك" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>منصة إتقان</h3>
+                    <p>منصة تعليمية شاملة لتطوير مهاراتك وتحقيق أهدافك</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#courses">الدورات</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="#">مركز المساعدة</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 منصة إتقان. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <div class="menu-overlay"></div>
+</body>
+</html>
